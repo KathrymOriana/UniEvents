@@ -1,0 +1,42 @@
+:root {
+  /* Marca: morado */
+  --c-primary-50: #f6f2ff;
+  --c-primary-100: #ece4ff;
+  --c-primary-200: #d9c9ff;
+  --c-primary-400: #9b72f2;
+  --c-primary: #5b34b5;
+  --c-primary-700: #472790;
+  --c-primary-900: #25124f;
+  --c-accent: #ff7a59;
+
+  /* Neutros y estados */
+  --c-bg: #f7f5fc;
+  --c-surface: #ffffff;
+  --c-text: #231a3b;
+  --c-muted: #6f6787;
+  --c-border: #e7e1f3;
+  --c-success: #17a673;
+  --c-warning: #e59a14;
+  --c-danger: #d6445f;
+
+  /* Tipografía: base 13px y escala en rem */
+  --font: 'Inter Variable', system-ui, sans-serif;
+  --fs-xs: 0.85rem;
+  --fs-sm: 0.92rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.2rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 2rem;
+  --fs-hero: clamp(2.2rem, 5vw, 3.4rem);
+
+  /* Espaciado, radios, sombras */
+  --sp-1: 0.35rem; --sp-2: 0.7rem; --sp-3: 1rem; --sp-4: 1.5rem; --sp-5: 2.25rem; --sp-6: 3.5rem;
+  --radius-sm: 0.6rem; --radius: 1rem; --radius-lg: 1.5rem; --radius-pill: 999px;
+  --shadow-sm: 0 1px 3px rgb(37 18 79 / 0.08);
+  --shadow: 0 10px 30px -12px rgb(37 18 79 / 0.22);
+  --shadow-lg: 0 24px 50px -20px rgb(37 18 79 / 0.35);
+
+  /* Layout */
+  --sidebar-w: 250px;
+  --topbar-h: 64px;
+}
