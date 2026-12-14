@@ -1,0 +1,21 @@
+{
+  "name": "unievents",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c magenta,cyan \"npm -w server run dev\" \"npm -w client run dev\"",
+    "db:up": "docker compose up -d db",
+    "db:setup": "npm -w server run db:setup",
+    "build": "npm -w client run build",
+    "images": "npm -w client run images",
+    "test": "npm -w client run test",
+    "test:coverage": "npm -w client run test:coverage",
+    "test:e2e": "npm -w client run cy:run"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

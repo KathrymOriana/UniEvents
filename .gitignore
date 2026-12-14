@@ -1,0 +1,19 @@
+# dependencias y compilados
+node_modules
+dist
+coverage
+
+# secretos y archivos locales
+.env
+server/uploads
+
+# sistema y editores
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json
+
+# Cypress
+client/cypress/screenshots
+client/cypress/videos
